@@ -42,7 +42,7 @@ PRODUCT_PACKAGES += \
     Chrome \
     Chrome-Stub \
     DevicePolicyPrebuilt-v10572820 \
-    GoogleContacts \
+    $(if $(filter true,$(TARGET_EXCLUDE_GOOGLE_CONTACTS)),,GoogleContacts) \
     GoogleTTS \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
@@ -120,7 +120,7 @@ PRODUCT_PACKAGES += \
     FamilySpacePrebuilt-v2026 \
     FilesPrebuilt \
     GeminiShell_227 \
-    GoogleDialer \
+    $(if $(filter true,$(TARGET_EXCLUDE_GOOGLE_DIALER)),,GoogleDialer) \
     GoogleRestorePrebuilt-v1054408 \
     KidsSupervisionStub \
     OdadPrebuilt \
@@ -172,7 +172,7 @@ PRODUCT_PACKAGES += \
     GoogleFeedback \
     GoogleServicesFramework \
     MoseyApp \
-    NexusLauncherRelease \
+    $(if $(filter true,$(TARGET_EXCLUDE_PIXEL_LAUNCHER)),,NexusLauncherRelease) \
     PixelSearchPrebuilt_26.02.00 \
     SetupWizardPixelPrebuilt_cd1a \
     StorageManagerGoogle \
